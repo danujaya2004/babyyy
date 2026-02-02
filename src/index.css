@@ -1,0 +1,57 @@
+:root {
+    --bg-color: #fff0f5;
+    /* Lavender Blush */
+    --primary-color: #ffb7b2;
+    /* Melon */
+    --secondary-color: #c7ceea;
+    /* Periwinkle */
+    --accent-color: #ff9aa2;
+    /* Salmon */
+    --text-color: #4a4a4a;
+    --card-bg: #ffffff;
+    --font-main: 'Nunito', sans-serif;
+    --font-heading: 'Fredoka', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background: linear-gradient(135deg, #fff0f5 0%, #e0e7ff 100%);
+    background-attachment: fixed;
+    color: var(--text-color);
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+button {
+    font-family: var(--font-heading);
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Scrollbar beautification */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-color);
+}
